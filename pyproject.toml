@@ -1,0 +1,36 @@
+[project]
+name = "aegis-vault"
+version = "0.1.0"
+description = "Threshold-controlled, hash-chained secret sharing with proactive share refresh — reference implementation"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "AGPL-3.0-or-later" }
+authors = [
+    { name = "Alexander Leonard", email = "Unityinix@gmail.com" }
+]
+keywords = [
+    "threshold-cryptography",
+    "shamir",
+    "secret-sharing",
+    "hash-chain",
+    "multi-agent",
+    "runtime-integrity",
+    "aegis"
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: GNU Affero General Public License v3 or later (AGPLv3+)",
+    "Programming Language :: Python :: 3",
+    "Topic :: Security :: Cryptography",
+    "Topic :: System :: Distributed Computing",
+]
+
+[project.urls]
+Homepage = "https://github.com/unityinix-ai"
+Repository = "https://github.com/unityinix-ai/aegis-vault"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
